@@ -106,13 +106,13 @@ async def show_my_list():
 
 
 @dp.message(RentCar.full_name)
-async def borrow_full_name(message: Message, state: FSMContext):
+async def rent_full_name(message: Message, state: FSMContext):
     pass
 
 @dp.message(RentCar.days)
 
 @dp.message(F.text == " 📋 My rents ")
-async def my_books(message: Message):
+async def (message: Message):
    pass
 
 
